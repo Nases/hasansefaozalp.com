@@ -109,8 +109,9 @@ ul li::before {
 }
 
 body {
-  width: 80ex;
+  max-width: 80ex;
   margin: 1em auto;
+  padding: 0 1em;
 }
 
 a {
